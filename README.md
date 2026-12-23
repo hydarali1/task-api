@@ -41,6 +41,5 @@ You need Python 3.11 or newer.
 
 ## AI assistance
 
-We wrote the application code, with some help from ChatGPT on the code
-and the project plan. Claude guided us through the setup and
-the configuration files, helped fix errors.
+ChatGPT helped us write the prompt for this project. We wrote the application code, with some help from claude on the code
+and the project plan. Claude guided us through the setup and the configuration files, helped fix errors.
